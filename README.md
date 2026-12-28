@@ -109,7 +109,9 @@ Currently at the conceptual design and hackathon presentation stage, with scope 
 ## 👩‍💻 Contributors
 
 - Kavya Hiremath
-- [Team member names]
+- Bindu
+- Srushti I Shiralashetti
+
 
 ---
 
