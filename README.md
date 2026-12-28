@@ -113,8 +113,6 @@ Currently at the conceptual design and hackathon presentation stage, with scope 
 - Srushti I Shiralashetti
 
 
----
-
 **Don't just plant more trees. Plant the right green infrastructure in the right place.**
 
 🌱 Towards greener, smarter and more sustainable cities.
